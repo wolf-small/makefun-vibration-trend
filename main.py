@@ -125,7 +125,7 @@ def detect_floor(t, y):
                 and max(t_high) < t[-1] - 0.15 * span
             low_at_ends = span > 0 and min(t_low) < t[0] + 0.15 * span \
                 and max(t_low) > t[-1] - 0.15 * span
-            if high_confined and low_at_ends and ratio < 5.0:
+            if high_confined and low_at_ends and ratio < 4.0:
                 continue
         mask = [False] * n
         for j in low_idx:
